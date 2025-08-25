@@ -1,9 +1,10 @@
 {
   "name": "darcula-port",
-  "displayName": "Darcula Port",
+  "displayName": "Darcula Theme (JetBrains Port)",
   "description": "JetBrains Darcula theme for VSCode and Cursor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "tockn",
+  "icon": "icon.png",
   "engines": {
     "vscode": "^1.80.0"
   },
@@ -13,7 +14,7 @@
   "contributes": {
     "themes": [
       {
-        "label": "Darcula (JetBrains Port)",
+        "label": "Darcula Theme (JetBrains Port)",
         "uiTheme": "vs-dark",
         "path": "./themes/darcula-color-theme.json"
       }
@@ -33,5 +34,9 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/tockn/darcula-port"
-  }
+  },
+  "bugs": {
+    "url": "https://github.com/tockn/darcula-port/issues"
+  },
+  "homepage": "https://github.com/tockn/darcula-port#readme"
 }
