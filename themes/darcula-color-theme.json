@@ -305,7 +305,7 @@
         "constant.language.false"
       ],
       "settings": {
-        "foreground": "#CC7832"
+        "foreground": "#9876AA"
       }
     },
     {
@@ -552,7 +552,14 @@
     },
     {
       "name": "Operator",
-      "scope": ["keyword.operator", "punctuation"],
+      "scope": ["keyword.operator"],
+      "settings": {
+        "foreground": "#A9B7C6"
+      }
+    },
+    {
+      "name": "Punctuation",
+      "scope": ["punctuation"],
       "settings": {
         "foreground": "#A9B7C6"
       }
@@ -570,7 +577,8 @@
         "punctuation.separator.comma",
         "punctuation.separator.parameter",
         "punctuation.separator.arguments",
-        "punctuation.separator"
+        "punctuation.separator.list",
+        "punctuation.separator.delimiter"
       ],
       "settings": {
         "foreground": "#CC7832"
@@ -966,17 +974,114 @@
       }
     },
     {
-      "name": "Go - Package",
+      "name": "Go - Package Declaration",
       "scope": ["entity.name.package.go"],
       "settings": {
         "foreground": "#A9B7C6"
       }
     },
     {
-      "name": "Go - Function Call",
-      "scope": ["support.function.go"],
+      "name": "Go - Package/Module Names",
+      "scope": ["entity.name.namespace.go", "support.other.module.go"],
+      "settings": {
+        "foreground": "#BACC7C"
+      }
+    },
+    {
+      "name": "Go - Type Names",
+      "scope": [
+        "entity.name.type.go",
+        "support.type.go",
+        "storage.type.go",
+        "entity.other.inherited-class.go"
+      ],
+      "settings": {
+        "foreground": "#7AA3C0"
+      }
+    },
+    {
+      "name": "Go - Pointer Star",
+      "scope": [
+        "keyword.operator.pointer.go",
+        "keyword.operator.address.go",
+        "punctuation.definition.variable.go"
+      ],
+      "settings": {
+        "foreground": "#A9B7C6"
+      }
+    },
+    {
+      "name": "Go - Package Qualified Types",
+      "scope": [
+        "entity.name.type.qualified.go",
+        "support.type.qualified.go",
+        "entity.name.type.package.go"
+      ],
+      "settings": {
+        "foreground": "#6A8759"
+      }
+    },
+    {
+      "name": "Go - Package Name in Qualified Types",
+      "scope": [
+        "entity.name.package.qualified.go",
+        "variable.other.module.go",
+        "entity.name.import.go"
+      ],
+      "settings": {
+        "foreground": "#BACC7C"
+      }
+    },
+    {
+      "name": "Go - Built-in Types",
+      "scope": [
+        "support.type.builtin.go",
+        "storage.type.string.go",
+        "storage.type.numeric.go",
+        "storage.type.boolean.go",
+        "storage.type.byte.go",
+        "storage.type.error.go"
+      ],
+      "settings": {
+        "foreground": "#CC7832"
+      }
+    },
+    {
+      "name": "Go - Keywords",
+      "scope": [
+        "keyword.control.go",
+        "keyword.function.go",
+        "keyword.import.go",
+        "keyword.package.go",
+        "keyword.type.go",
+        "keyword.struct.go",
+        "keyword.interface.go",
+        "keyword.const.go",
+        "keyword.var.go"
+      ],
+      "settings": {
+        "foreground": "#CC7832"
+      }
+    },
+    {
+      "name": "Go - nil",
+      "scope": ["constant.language.go", "constant.language.nil.go"],
+      "settings": {
+        "foreground": "#CC7832"
+      }
+    },
+    {
+      "name": "Go - Function Declaration",
+      "scope": ["entity.name.function.go"],
       "settings": {
         "foreground": "#FFC66D"
+      }
+    },
+    {
+      "name": "Go - Function Call",
+      "scope": ["support.function.go", "meta.function-call.go"],
+      "settings": {
+        "foreground": "#A9B7C6"
       }
     },
     {
@@ -984,6 +1089,69 @@
       "scope": ["support.function.builtin.go"],
       "settings": {
         "foreground": "#FFC66D"
+      }
+    },
+    {
+      "name": "Go - Variables and Parameters",
+      "scope": [
+        "variable.other.go",
+        "variable.parameter.go",
+        "variable.other.assignment.go"
+      ],
+      "settings": {
+        "foreground": "#A9B7C6"
+      }
+    },
+    {
+      "name": "Go - Method Receiver",
+      "scope": [
+        "variable.parameter.receiver.go",
+        "variable.other.receiver.go",
+        "meta.receiver.go variable.parameter.go"
+      ],
+      "settings": {
+        "foreground": "#4A99D6"
+      }
+    },
+    {
+      "name": "Go - Field Access",
+      "scope": [
+        "variable.other.property.go",
+        "variable.other.member.go",
+        "punctuation.accessor.go"
+      ],
+      "settings": {
+        "foreground": "#9876AA"
+      }
+    },
+    {
+      "name": "Go - Struct Field Names",
+      "scope": ["meta.struct.field.go", "variable.field.go"],
+      "settings": {
+        "foreground": "#9876AA"
+      }
+    },
+    {
+      "name": "Go - Operators",
+      "scope": [
+        "keyword.operator.go",
+        "keyword.operator.assignment.go",
+        "keyword.operator.comparison.go",
+        "keyword.operator.logical.go",
+        "keyword.operator.arithmetic.go"
+      ],
+      "settings": {
+        "foreground": "#A9B7C6"
+      }
+    },
+    {
+      "name": "Go - Type Punctuation",
+      "scope": [
+        "punctuation.other.period.go",
+        "punctuation.separator.namespace.go"
+      ],
+      "settings": {
+        "foreground": "#A9B7C6"
       }
     },
     {
@@ -1000,5 +1168,37 @@
         "foreground": "#BBB529"
       }
     }
-  ]
+  ],
+  "semanticHighlighting": true,
+  "semanticTokenColors": {
+    // Go specific
+    "type.defaultLibrary:go": "#7AA3C0",
+    "variable.defaultLibrary:go": "#A9B7C6",
+    "function.defaultLibrary:go": "#FFC66D",
+    "parameter:go": "#A9B7C6",
+    "parameter.declaration:go": "#A9B7C6",
+    "variable:go": "#A9B7C6",
+    "variable.readonly:go": "#9876AA",
+    "property:go": "#9876AA",
+    "function:go": "#A9B7C6",
+    "function.declaration:go": "#FFC66D",
+    "method:go": "#A9B7C6",
+    "method.declaration:go": "#FFC66D",
+    "type:go": "#7AA3C0",
+    "namespace:go": "#BACC7C",
+    "struct:go": "#7AA3C0",
+    "interface:go": "#7AA3C0",
+    "typeParameter:go": "#7AA3C0",
+
+    // Receiver parameter (method receiver like 'h' in func (h Hoge))
+    "selfParameter:go": "#4A99D6",
+    "parameter.receiver:go": "#4A99D6",
+    "variable.receiver:go": "#4A99D6",
+    "selfParameter": "#4A99D6",
+    "variable.definition.pointer:go": "#4A99D6",
+
+    // Package names (like 'context' in context.Context)
+    "module:go": "#BACC7C",
+    "package:go": "#BACC7C"
+  }
 }

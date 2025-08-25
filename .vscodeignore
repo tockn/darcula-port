@@ -15,6 +15,7 @@ test.tsx
 test.ts
 test.jsx
 test.js
+test.go
 test/**
 *.test.*
 *.map
