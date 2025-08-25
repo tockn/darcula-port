@@ -1,0 +1,37 @@
+{
+  "name": "real-darcula",
+  "displayName": "Real Darcula",
+  "description": "JetBrains Darcula theme for VSCode and Cursor",
+  "version": "1.0.0",
+  "publisher": "tockn",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Real Darcula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/darcula-color-theme.json"
+      }
+    ]
+  },
+  "keywords": [
+    "theme",
+    "dark",
+    "darcula",
+    "jetbrains",
+    "webstorm",
+    "intellij",
+    "goland"
+  ],
+  "author": "tockn",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tockn/real-darcula"
+  }
+}
