@@ -1,6 +1,6 @@
 {
-  "name": "real-darcula",
-  "displayName": "Real Darcula",
+  "name": "darcula-port",
+  "displayName": "Darcula Port",
   "description": "JetBrains Darcula theme for VSCode and Cursor",
   "version": "1.0.0",
   "publisher": "tockn",
@@ -13,7 +13,7 @@
   "contributes": {
     "themes": [
       {
-        "label": "Real Darcula",
+        "label": "Darcula (JetBrains Port)",
         "uiTheme": "vs-dark",
         "path": "./themes/darcula-color-theme.json"
       }
@@ -32,6 +32,6 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/tockn/real-darcula"
+    "url": "https://github.com/tockn/darcula-port"
   }
 }

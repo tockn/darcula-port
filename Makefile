@@ -1,5 +1,5 @@
 # VSCode Theme Extension Build & Install Makefile
-EXTENSION_NAME = real-darcula
+EXTENSION_NAME = darcula-port
 VERSION = $(shell node -p "require('./package.json').version")
 VSIX_FILE = $(EXTENSION_NAME)-$(VERSION).vsix
 
@@ -64,7 +64,7 @@ clean: ## Remove built files and development links
 
 uninstall: ## Uninstall the extension from VSCode
 	@echo "$(YELLOW)Uninstalling extension...$(NC)"
-	@code --uninstall-extension tockn.real-darcula 2>/dev/null || true
+	@code --uninstall-extension tockn.darcula-port 2>/dev/null || true
 	@echo "$(GREEN)✓ Extension uninstalled$(NC)"
 
 package: build ## Alias for build
