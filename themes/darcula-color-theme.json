@@ -1,5 +1,5 @@
 {
-  "name": "tockn-Darcula",
+  "name": "real-darcula",
   "type": "dark",
   "colors": {
     // Editor colors
@@ -650,14 +650,19 @@
     {
       "name": "JSX/TSX - Component Names",
       "scope": [
-        "entity.name.tag.jsx",
-        "entity.name.tag.tsx",
         "support.class.component.jsx",
         "support.class.component.tsx",
         "support.class.component"
       ],
       "settings": {
         "foreground": "#33D0AD"
+      }
+    },
+    {
+      "name": "JSX/TSX - Tag Names",
+      "scope": ["entity.name.tag.jsx", "entity.name.tag.tsx"],
+      "settings": {
+        "foreground": "#FFC66D"
       }
     },
     {
@@ -996,7 +1001,7 @@
         "entity.other.inherited-class.go"
       ],
       "settings": {
-        "foreground": "#6AB8D0"
+        "foreground": "#A9B7C6"
       }
     },
     {
@@ -1040,7 +1045,9 @@
         "storage.type.numeric.go",
         "storage.type.boolean.go",
         "storage.type.byte.go",
-        "storage.type.error.go"
+        "storage.type.error.go",
+        "storage.type.int.go",
+        "storage.type.bool.go"
       ],
       "settings": {
         "foreground": "#CC7832"
@@ -1110,7 +1117,7 @@
         "meta.receiver.go variable.parameter.go"
       ],
       "settings": {
-        "foreground": "#4A99D6"
+        "foreground": "#5EA4B9"
       }
     },
     {
@@ -1167,12 +1174,24 @@
       "settings": {
         "foreground": "#BBB529"
       }
+    },
+    {
+      "name": "Generic Type Parameters",
+      "scope": [
+        "entity.name.type.parameter",
+        "meta.type.parameters",
+        "support.type.parameter",
+        "storage.type.generic"
+      ],
+      "settings": {
+        "foreground": "#5C918C"
+      }
     }
   ],
   "semanticHighlighting": true,
   "semanticTokenColors": {
     // Go specific
-    "type.defaultLibrary:go": "#6AB8D0",
+    "type.defaultLibrary:go": "#CC7832",
     "variable.defaultLibrary:go": "#A9B7C6",
     "function.defaultLibrary:go": "#FFC66D",
     "parameter:go": "#A9B7C6",
@@ -1184,16 +1203,27 @@
     "function.declaration:go": "#FFC66D",
     "method:go": "#A9B7C6",
     "method.declaration:go": "#FFC66D",
-    "type:go": "#6AB8D0",
-    "namespace:go": "#BACC7C",
-    "struct:go": "#6AB8D0",
-    "interface:go": "#6AB8D0",
-    "typeParameter:go": "#6AB8D0",
+    "type:go": "#5EA4B9",
+    "type.definition:go": "#A9B7C6",
+    "namespace:go": "#9AAA62",
+    "struct:go": "#5EA4B9",
+    "struct.definition:go": "#A9B7C6",
+    "interface:go": "#5EA4B9",
+    "typeParameter:go": "#5C918C",
+    "interface.definition:go": "#A9B7C6",
+    "function.definition.signature:go": "#FFC66D",
+
+    // Generic Type Parameters for all languages
+    "typeParameter": "#5C918C",
+    "typeParameter:typescript": "#5C918C",
+    "typeParameter:typescriptreact": "#5C918C",
+    "typeParameter:javascript": "#5C918C",
+    "typeParameter:javascriptreact": "#5C918C",
 
     // Receiver parameter (method receiver like 'h' in func (h Hoge))
-    "selfParameter:go": "#4A99D6",
-    "parameter.receiver:go": "#4A99D6",
-    "variable.receiver:go": "#4A99D6",
+    "selfParameter:go": "#5EA4B9",
+    "parameter.receiver:go": "#5EA4B9",
+    "variable.receiver:go": "#5EA4B9",
 
     // Package names (like 'context' in context.Context)
     "module:go": "#BACC7C",
