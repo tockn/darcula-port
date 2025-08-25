@@ -287,7 +287,7 @@
         "meta.template.expression"
       ],
       "settings": {
-        "foreground": "#CC7832"
+        "foreground": "#A9B7C6"
       }
     },
     {
@@ -305,7 +305,7 @@
         "constant.language.false"
       ],
       "settings": {
-        "foreground": "#9876AA"
+        "foreground": "#CC7832"
       }
     },
     {
@@ -996,7 +996,7 @@
         "entity.other.inherited-class.go"
       ],
       "settings": {
-        "foreground": "#7AA3C0"
+        "foreground": "#6AB8D0"
       }
     },
     {
@@ -1172,33 +1172,35 @@
   "semanticHighlighting": true,
   "semanticTokenColors": {
     // Go specific
-    "type.defaultLibrary:go": "#7AA3C0",
+    "type.defaultLibrary:go": "#6AB8D0",
     "variable.defaultLibrary:go": "#A9B7C6",
     "function.defaultLibrary:go": "#FFC66D",
     "parameter:go": "#A9B7C6",
     "parameter.declaration:go": "#A9B7C6",
     "variable:go": "#A9B7C6",
     "variable.readonly:go": "#9876AA",
+    "variable.readonly.defaultLibrary:go": "#CC7832",
     "property:go": "#9876AA",
-    "function:go": "#A9B7C6",
     "function.declaration:go": "#FFC66D",
     "method:go": "#A9B7C6",
     "method.declaration:go": "#FFC66D",
-    "type:go": "#7AA3C0",
+    "type:go": "#6AB8D0",
     "namespace:go": "#BACC7C",
-    "struct:go": "#7AA3C0",
-    "interface:go": "#7AA3C0",
-    "typeParameter:go": "#7AA3C0",
+    "struct:go": "#6AB8D0",
+    "interface:go": "#6AB8D0",
+    "typeParameter:go": "#6AB8D0",
 
     // Receiver parameter (method receiver like 'h' in func (h Hoge))
     "selfParameter:go": "#4A99D6",
     "parameter.receiver:go": "#4A99D6",
     "variable.receiver:go": "#4A99D6",
-    "selfParameter": "#4A99D6",
-    "variable.definition.pointer:go": "#4A99D6",
 
     // Package names (like 'context' in context.Context)
     "module:go": "#BACC7C",
-    "package:go": "#BACC7C"
+    "package:go": "#BACC7C",
+
+    "method.definition.signature:go": "#FFC66D",
+    "method.signature:go": "#AA9871",
+    "function.signature:go": "#AA9871"
   }
 }
